@@ -1,21 +1,20 @@
-Projects Included
+🛠️ Key Skills & Features
 
-Image Slider: Interactive carousel with navigation controls.
+⚛️ React Fundamentals: Functional components, JSX, props, state
 
-Star Rating Component: Dynamic star rating system.
+💡 Hooks: useState, useEffect, useContext
 
-Travel Website: Functional multi-page site using React Router and Context API.
+🌐 Routing & Navigation: react-router-dom for multi-page apps
 
-Other Mini Projects: Various small apps demonstrating React features.
+🗂️ State Management: Context API & props
 
-Key Features
+🎨 UI/UX: Responsive interfaces with CSS & React Icons
 
-React Fundamentals: Functional components, JSX, props, state, hooks (useState, useEffect, useContext).
+📦 Reusable Components: Clean, modular, and maintainable code
 
-Routing & Navigation: Client-side routing using react-router-dom.
-
-State Management: Context API and props for handling app-wide state.
-
-UI/UX: Responsive interfaces with CSS and React Icons.
-
-Code Quality: Clean, readable, and reusable components.
+📂 Projects Included
+🚀 Project	📝 Description	✨ Features
+🖼️ Image Slider	Interactive carousel with navigation controls	Smooth navigation, responsive design
+⭐ Star Rating	Dynamic star rating component	Clickable stars, visual feedback
+🌍 Travel Website	Multi-page site using React Router & Context API	Fully responsive, interactive pages
+📝 Mini Projects	Small apps demonstrating React basics	Fun projects to practice React features
